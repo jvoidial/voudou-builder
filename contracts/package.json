@@ -7,7 +7,7 @@
     "prepare:deploy": "node scripts/prepare-deploy.js"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
     "hardhat": "^2.22.0"
   }
 }
