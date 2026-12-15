@@ -3,3 +3,4 @@ out/
 cache/
 broadcast/
 foundry/
+node_modules/
